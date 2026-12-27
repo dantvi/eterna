@@ -111,7 +111,7 @@ The project will now run on localhost:5173 (Vite default port). Sign-in needs yo
 ## Author
 
 - GitHub - [@dantvi](https://github.com/dantvi)
-- LinkedIn - [@danieltving](https://www.linkedin.com/in/danieltving/)
+- LinkedIn - [@danielanderssonsteiger](https://www.linkedin.com/in/danielanderssonsteiger/)
 
 ## Acknowledgments
 
