@@ -1,6 +1,8 @@
 # Eterna - Elegant Jewelry E-Commerce Platform 💎
 
-Eterna is an elegant jewelry e-commerce platform designed to provide a seamless online shopping experience. This project demonstrates full-stack development skills, utilizing React and TypeScript for the front-end and Firebase for authentication and data handling. Future iterations will transition the backend to Node.js, Express, and PostgreSQL for enhanced flexibility and scalability.
+Eterna is an elegant jewelry e-commerce platform designed to provide a seamless online shopping experience. The front end is built with React and TypeScript. Firebase handles sign-in, and products and categories come from a separate Express API, [`eterna-api`](https://github.com/dantvi/eterna-api), which stores its data in Firestore.
+
+This is an earlier project from 2025. There is no live demo right now.
 
 ## Table of contents
 
@@ -36,7 +38,7 @@ Eterna allows users to:
 ### Links
 
 - Frontend: [GitHub Repository](https://github.com/dantvi/eterna)
-- Live Site URL: [Eterna](https://eterna.dtcode.se/)
+- Backend: [GitHub Repository](https://github.com/dantvi/eterna-api)
 
 ### Built with
 
@@ -48,10 +50,9 @@ Eterna allows users to:
 
 #### Backend
 - Firebase Authentication – For secure user sign-in/sign-up.
-- Firestore (temporary) – For initial product data handling (soon to be replaced with PostgreSQL).
+- Node.js, Express & Firestore – Product and category data, in the separate `eterna-api` repository.
 
 #### Other Tools
-- One.com – Hosting for the front-end.
 - Cloudinary (planned) – For optimized product image storage.
 - PostgreSQL (future update) – For advanced product management and user data.
 
@@ -59,7 +60,6 @@ Eterna allows users to:
 
 - Shopping Experience
   - Users can browse and explore various jewelry categories.
-  - Clicking a product shows detailed information.
 - Authentication
   - Users can sign in with an email & password or Google Sign-In.
   - Upon authentication, their email is displayed in the navigation.
@@ -78,8 +78,8 @@ This project allowed me to:
 ### Continued development
 
 Future updates will include:
-- Migrating Firestore to Node.js & PostgreSQL for better data management.
-- Adding a checkout and payment gateway for real transactions.
+- Moving product data from Firestore to PostgreSQL.
+- Adding a payment gateway for real transactions.
 - Optimizing images with Cloudinary for faster loading.
 - Implementing user order history and wishlists.
 
@@ -99,7 +99,7 @@ npm install
 npm run dev
 ```
 
-The project will now run on localhost:5173 (Vite default port).
+The project will now run on localhost:5173 (Vite default port). Sign-in needs your own Firebase settings in `.env` (the `VITE_FIREBASE_*` variables in `src/utils/firebase.utils.ts`), and products need `eterna-api` running on port 3000.
 
 ### Useful resources
 
